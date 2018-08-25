@@ -1,1 +1,1 @@
-Welcome to the projeto_eng_software wiki!
+Wiki para o projeto da disciplina SIN5005 - Tópicos em Engenharia de Software.
