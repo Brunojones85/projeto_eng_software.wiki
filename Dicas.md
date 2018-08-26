@@ -7,3 +7,5 @@ Configuração do Cucumber: https://github.com/cucumber/cucumber-rails
 Entrega Contínua com Ruby on Rails, GitHub, Code Climate, Travis CI e Heroku: https://tasafo.wordpress.com/2014/10/06/entrega-continua-com-ruby-on-rails-github-code-climate-travis-ci-e-heroku/
 
 Integração Heroku: https://devcenter.heroku.com/articles/getting-started-with-rails5
+
+Install Ruby on Rails · Ubuntu Linux: http://railsapps.github.io/installrubyonrails-ubuntu.html
