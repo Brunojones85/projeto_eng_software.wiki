@@ -5,3 +5,5 @@ Configuração do RSPEC: https://github.com/rspec/rspec-rails
 Configuração do Cucumber: https://github.com/cucumber/cucumber-rails
 
 Entrega Contínua com Ruby on Rails, GitHub, Code Climate, Travis CI e Heroku: https://tasafo.wordpress.com/2014/10/06/entrega-continua-com-ruby-on-rails-github-code-climate-travis-ci-e-heroku/
+
+Integração Heroku: https://devcenter.heroku.com/articles/getting-started-with-rails5
