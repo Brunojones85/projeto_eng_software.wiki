@@ -9,3 +9,10 @@ Entrega Contínua com Ruby on Rails, GitHub, Code Climate, Travis CI e Heroku: h
 Integração Heroku: https://devcenter.heroku.com/articles/getting-started-with-rails5
 
 Install Ruby on Rails · Ubuntu Linux: http://railsapps.github.io/installrubyonrails-ubuntu.html
+
+
+Para que os recursos (javascript, imagens, páginas de estilo CSS) estejam disponíveis no ambiente de produção, é necessário executar:
+
+rake assets:precompile
+
+E versionar os arquivos gerados para que o Heroku consiga encontrá-los.
