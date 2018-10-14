@@ -16,3 +16,8 @@ Para que os recursos (javascript, imagens, páginas de estilo CSS) estejam dispo
 rake assets:precompile
 
 E versionar os arquivos gerados para que o Heroku consiga encontrá-los.
+
+
+Dicas para o capybara:
+
+https://gist.github.com/zhengjia/428105
