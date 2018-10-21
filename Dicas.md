@@ -17,6 +17,8 @@ rake assets:precompile
 
 E versionar os arquivos gerados para que o Heroku consiga encontrá-los.
 
+Adicionar novas colunas em tabelas: https://codequizzes.wordpress.com/2013/06/06/rails-migrations-to-add-a-column-and-change-column-type/
+
 
 Dicas para o capybara:
 
